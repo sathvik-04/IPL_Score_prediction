@@ -1,1 +1,34 @@
 # Git ignore for IPL project
+# Python virtual environment
+sklearn_env/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files / models
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Plotly / other generated files
+*.html
+*.csv
+
+# Git LFS tracking (if you want to track large files instead)
+.gitattributes
